@@ -1,17 +1,17 @@
 Sebelumnya kita membuat Login_Form dengan CodeIgniter, sekarang kita lanjutkan untuk membuat halaman User yang didalamnya memuat CRUD yaitu Create, Read, Update, dan Delete. Kita akan menggunakan database yang sebelumnya sudah dibuat. Untuk tampilan dari halaman user akan memuat tombol untuk tambah data, edit, delete, dan logout, kemudian apabila tombol delete di klik akan menampilkan dialog konfirmasi sebelum data dihapus.
 
 
-##  **1. Fungsi untuk menampilkan Data**
+**1. Fungsi untuk menampilkan Data**
 Membuat fungsi untuk menampilkan data. Membuat fungsi untuk menampilkan data yang ada di database. Kita buka model **M_user** kemudian tambahkan fungsi **get_user** berikut.
 
 ![M_user](https://user-images.githubusercontent.com/62317647/87675700-e8f12000-c7a1-11ea-835d-845aee90b577.PNG)
 
-## **2. Membuat Controller User**
+**2. Membuat Controller User**
 Selanjutnya buat controller untuk menampilkan view, buat dengan nama **User**, kemudian tambahkan kodenya
 
 ![user](https://user-images.githubusercontent.com/62317647/87676650-0ffc2180-c7a3-11ea-843d-9a588e8a9e6a.PNG)
 
-**## 3. Membuat Halaman User View**
+**3. Membuat Halaman User View**
 Lalu membuat halaman untuk menampilkan datanya, di folder **Views** buatlah file dengan nama **user_views** tambahkan kodenya
 
 ![user view 1](https://user-images.githubusercontent.com/62317647/87677312-d11a9b80-c7a3-11ea-8912-9648f8d6ff02.PNG)
@@ -26,7 +26,7 @@ kemudian pada kode ini.
 
 Fungsi **Hapus Data** dengan parameter id yang akan dikirim ke dalam button delete. Jika button delete di klik maka akan muncul dialog konfirmasi.
 
-**## 4. Membuat Halaman Tambah Data**
+**4. Membuat Halaman Tambah Data**
 Sama seperti sebelumnya kita akan membuat view untuk menampilkan form tambah data, kita juga menggunakan bootstrap disini. Oke tambahkan kode berikut ini.
 
 ![tambah data 1](https://user-images.githubusercontent.com/62317647/87679933-ff4daa80-c7a6-11ea-8d78-cea384dc1343.PNG)
