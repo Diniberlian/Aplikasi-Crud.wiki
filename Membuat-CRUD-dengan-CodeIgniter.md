@@ -49,7 +49,57 @@ Terdapat atribut **action="/user/updateData"** **method="POST"** pada formnya ya
 
 **6. Membuat fungsi pada data pada model**
 
+buka model yang sudah kita buat tadi yaitu **M_user**, kemudian disini kita akan membuat fungsi **saveUser** untuk menyimpan data user. Kita menggunakan query builder CI 4 seperti berikut, tambahkan kode ini.
 
+![save user](https://user-images.githubusercontent.com/62317647/87685062-2909d000-c7ad-11ea-98b3-30af182d56c7.PNG)
+
+7. Membuat fungsi untuk menghapus data pada model
+
+Masih di dalam model **M_user** tambahkan fungsi untuk menghapus data berikut.
+
+![delete user](https://user-images.githubusercontent.com/62317647/87685217-56ef1480-c7ad-11ea-9aa1-944eeca6f819.PNG)
+
+8. Membuat fungsi untuk update
+
+Tambahkan satu fungsi lagi di **M_user** untuk melakukan update data
+
+![update user](https://user-images.githubusercontent.com/62317647/87685365-8140d200-c7ad-11ea-9e8e-049764840121.PNG)
+
+9. Membuat fungsi tambah data 
+
+Masuk kedalam controller **user** kemudian tambahkan fungsi berikut 
+
+![user tambah data](https://user-images.githubusercontent.com/62317647/87685597-c7963100-c7ad-11ea-8fe1-b9bbe184673a.PNG)
+
+Pada fungsi diatas kita arahkan dulu ke halaman view tambah data, kemudian apabila tombol save di klik, maka akan mengambil inputan dari form dan memanggil fungsi **saveUser** untuk menyimpan datanya ke database.
+
+10. Membuat fungsi Delete
+
+Masih di dalam controller, kita buat fungsi **delete** untuk menghapus data apabila tombol delete di klik pada halaman user yang tadi sudah kita arahkan.
+
+![g](https://user-images.githubusercontent.com/62317647/87686567-d6311800-c7ae-11ea-81f2-d5371c9adbdb.PNG)
+
+11. Membuat fungsi edit dan update data
+
+Kemudian kita buat fungsi lagi di dalam controller **user** untuk edit dan hapus data, tambahkan kode berikut.
+
+![image](https://user-images.githubusercontent.com/62317647/87686830-2f00b080-c7af-11ea-93c6-08bda239e2ef.png)
+
+Ketika tombol **edit** di klik pada halaman **user** maka akan mengarah ke halaman edit user dengan membawa parameter id, kemudian setelah data di update akan redirect kembali ke halaman user
+
+12. Redirect dari login ke user
+
+Terakhir kita akan redirect ke halaman user apabila berhasil login, kita hanya tinggal mengganti viewnya saja ketika login berhasil.
+
+![image](https://user-images.githubusercontent.com/62317647/87687551-11801680-c7b0-11ea-97d1-9d2467d125c2.png)
+
+**## HASIL**
+
+Login terlebih dahulu :
+
+![image](https://user-images.githubusercontent.com/62317647/87688219-e9dd7e00-c7b0-11ea-8621-bc1bd4da29ee.png)
+
+Tampilan halaman user ketika berhasil login dan menampilkan data user :
 
 
 
