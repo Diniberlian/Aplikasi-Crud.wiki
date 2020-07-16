@@ -30,7 +30,6 @@ Fungsi **Hapus Data** dengan parameter id yang akan dikirim ke dalam button dele
 Sama seperti sebelumnya kita akan membuat view untuk menampilkan form tambah data, kita juga menggunakan bootstrap disini. Oke tambahkan kode berikut ini.
 
 ![tambah data 1](https://user-images.githubusercontent.com/62317647/87679933-ff4daa80-c7a6-11ea-8d78-cea384dc1343.PNG)
-
 ![tambah data 2](https://user-images.githubusercontent.com/62317647/87679939-01176e00-c7a7-11ea-8b3d-7ff6810d67bd.PNG)
 
 Perhatikan atribut Form **action="/user/save"** **method"POST"** yang artinya ketika tombol save di klik maka akan diarahkan dengan controller **user** dan memanggil fungsi **save** yang akan kita buat nanti dan juga menggunakan method **POST** untuk mengirim data.
@@ -39,7 +38,6 @@ Perhatikan atribut Form **action="/user/save"** **method"POST"** yang artinya ke
 Sama seperti sebelumnya kita buat file di dalam folder **Views** untuk menampilkan view edit data, tambahkan kode berikut ini.
 
 ![edit data 1](https://user-images.githubusercontent.com/62317647/87680507-b8ac8000-c7a7-11ea-9d06-09c77f02895d.PNG)
-
 ![edit data 2](https://user-images.githubusercontent.com/62317647/87680556-c3ffab80-c7a7-11ea-9d6c-ec728fe8b579.PNG)
 
 Terdapat atribut **action="/user/updateData"** **method="POST"** pada formnya yang mengarah ke controller **user** dan fungsi **update Data** yang akan kita buat, lalu untuk mengirim data kembali kita menggunakan method **POST**.
