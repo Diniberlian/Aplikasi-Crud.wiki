@@ -93,13 +93,38 @@ Terakhir kita akan redirect ke halaman user apabila berhasil login, kita hanya t
 
 ![image](https://user-images.githubusercontent.com/62317647/87687551-11801680-c7b0-11ea-97d1-9d2467d125c2.png)
 
-**## HASIL**
+**H A S I L**
 
 Login terlebih dahulu :
 
-![image](https://user-images.githubusercontent.com/62317647/87688219-e9dd7e00-c7b0-11ea-8621-bc1bd4da29ee.png)
+![image](https://user-images.githubusercontent.com/62317647/87690160-4772ca00-c7b3-11ea-9ce6-03adc0cb24d8.png)
 
 Tampilan halaman user ketika berhasil login dan menampilkan data user :
+
+![tampilan](https://user-images.githubusercontent.com/62317647/87690275-70935a80-c7b3-11ea-92ce-3a5a0f857146.PNG)
+
+Klik tombol tambah data, akan mengarah ke halaman untuk menambah data user:
+
+![tampilan tambah data](https://user-images.githubusercontent.com/62317647/87690422-a46e8000-c7b3-11ea-93e4-dba7d7bfe255.PNG)
+
+Kembali ke halaman user setelah tombol save di klik data akan masuk :
+
+![tuhkannambah](https://user-images.githubusercontent.com/62317647/87690640-e697c180-c7b3-11ea-9505-00d4d2e12a51.PNG)
+
+Menampilkan dialog konfirmasi ketika tombol delete di klik untuk menghapus data :
+
+![konfirmasi delete](https://user-images.githubusercontent.com/62317647/87690708-fb745500-c7b3-11ea-9280-5afc6cb349a0.PNG)
+
+Menampilkan halaman edit data ketika tombol edit di klik dan melakukan edit data pada form :
+
+![tampilan edit data](https://user-images.githubusercontent.com/62317647/87690892-2fe81100-c7b4-11ea-9121-6a139e137a30.PNG)
+
+Tampilan ketika berhasil di edit :
+
+![tuhkannambah 2](https://user-images.githubusercontent.com/62317647/87691014-5017d000-c7b4-11ea-9240-e8b3127d794a.PNG)
+
+
+
 
 
 
